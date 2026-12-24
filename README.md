@@ -1,1 +1,0 @@
-# diabetic_prediction_system
